@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- 여기에 GA4 코드 붙여넣기 -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>허동훈 | CX·Operation 포트폴리오</title>
+<meta name="description" content="8년 1개월, 5개 산업을 거치며 리스크를 구조로 바꿔 온 CX 기획자 허동훈의 포트폴리오">
+<style>
+:root{--bg:#fafaf7;--card:#fff;--ink:#16181d;--sub:#5b6068;--line:#e6e6e0;--navy:#0f1e3d;--accent:#d7f23a;--accent-dark:#8fa816}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,250,247,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.logo{font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.logo span{background:var(--accent);padding:1px 6px;border-radius:4px;margin-left:4px;font-size:12px}
+.menu{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.menu a{font-size:13.5px;font-weight:600;color:var(--sub);padding:6px 10px;border-radius:999px;white-space:nowrap;transition:.2s}
+.menu a:hover,.menu a.active{background:var(--navy);color:#fff}
+.hero{padding:116px 0 36px;background:linear-gradient(180deg,#fff 0,var(--bg) 100%)}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.08em;background:var(--navy);color:var(--accent);padding:5px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(27px,5vw,44px);line-height:1.25;letter-spacing:-.03em;font-weight:800;max-width:880px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--accent) 62%)}
+.hero p.lead{margin-top:16px;color:var(--sub);max-width:720px;font-size:16.5px}
+.about{margin-top:18px;max-width:760px;border-left:4px solid var(--accent);background:#fff;border-radius:0 10px 10px 0;padding:12px 16px;font-size:14px;color:var(--sub);line-height:1.6}
+.about b{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;font-weight:700;padding:12px 22px;border-radius:10px;border:2px solid var(--navy);transition:.2s;font-size:15px}
+.btn:hover{background:var(--accent);color:var(--navy);border-color:var(--accent)}
+.cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 16px;border-top:4px solid var(--accent)}
+.kpi b{display:block;font-size:clamp(24px,3.3vw,34px);letter-spacing:-.04em;color:var(--navy);line-height:1.1}
+.kpi span{display:block;margin-top:8px;font-size:13px;color:var(--sub);font-weight:500;line-height:1.4}
+.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.mini div{background:#f1f1ea;border-radius:10px;padding:10px 12px;font-size:12.5px;color:var(--sub);line-height:1.4}
+.mini b{display:block;color:var(--navy);font-size:17px;letter-spacing:-.02em}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.tag{font-size:12.5px;font-weight:800;letter-spacing:.1em;color:var(--accent-dark);text-transform:uppercase}
+h2{font-size:clamp(22px,3.3vw,30px);letter-spacing:-.025em;margin:6px 0 8px;line-height:1.3}
+.desc{color:var(--sub);max-width:760px;margin-bottom:24px}
+.ribbon{display:flex;gap:3px;height:52px;margin:6px 0 8px}
+.seg{flex-basis:0;min-width:0;background:#e9e9e1;border-radius:8px;display:flex;flex-direction:column;justify-content:center;padding:4px 8px;overflow:hidden;transition:.2s;border:1px solid var(--line)}
+.seg:hover,.seg.on{background:var(--navy);color:#fff}
+.seg b{font-size:12.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg small{font-size:11px;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg.last{background:var(--accent);border-color:var(--navy);color:var(--navy)}
+.seg.last:hover,.seg.last.on{background:var(--navy);color:var(--accent)}
+.ribcap{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);margin-bottom:18px}
+.tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:10px;flex-wrap:wrap}
+.tools .hint{font-size:13px;color:var(--sub)}
+.tbtn{font-size:13px;font-weight:700;border:1px solid var(--navy);border-radius:999px;padding:6px 14px;color:var(--navy);background:#fff}
+.tbtn:hover{background:var(--navy);color:#fff}
+.tl{position:relative;padding-left:30px;border-left:3px solid var(--navy);margin-left:8px}
+.node{position:relative;margin-bottom:14px}
+.node::before{content:"";position:absolute;left:-41px;top:22px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+.node.main::before{background:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:box-shadow .2s,border-color .2s}
+.card.open{border-color:var(--navy);box-shadow:0 8px 24px rgba(15,30,61,.08)}
+.head{width:100%;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:16px 20px}
+.head .per{font-size:12.5px;font-weight:700;color:var(--accent-dark);letter-spacing:.04em}
+.head h3{font-size:17.5px;letter-spacing:-.02em;line-height:1.35;margin:2px 0}
+.head .num{font-size:13px;font-weight:800;background:var(--accent);color:var(--navy);padding:3px 10px;border-radius:999px;display:inline-block;margin-top:6px}
+.plus{width:30px;height:30px;border-radius:50%;border:2px solid var(--navy);display:grid;place-items:center;font-weight:800;font-size:17px;line-height:1;transition:.25s;flex:none}
+.card.open>.head .plus,.q.open>.head .plus{transform:rotate(45deg);background:var(--navy);color:var(--accent)}
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.card.open>.panel,.q.open>.panel{grid-template-rows:1fr}
+.panel>.in{overflow:hidden}
+.body{padding:0 20px 18px}
+.body ul.b li{font-size:14.5px;padding-left:14px;position:relative;margin-bottom:6px}
+.body ul.b li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--accent-dark)}
+.body li b{color:var(--navy)}
+.subhead{font-size:13px;font-weight:800;color:var(--navy);margin:14px 0 8px;letter-spacing:.04em}
+.q{margin-bottom:8px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.q.open{border-color:var(--navy);background:#fff}
+.q .head{padding:11px 14px}
+.q .head h3{font-size:15px}
+.q .plus{width:24px;height:24px;font-size:14px}
+.q .body{padding:0 14px 12px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:16px}
+.case h3{font-size:18px;letter-spacing:-.02em;margin-bottom:2px}
+.case .src{font-size:12.5px;color:var(--sub);margin-bottom:14px}
+.gl{font-size:12.5px;color:var(--sub);background:#f1f1ea;border-radius:10px;padding:8px 12px;margin-bottom:14px;line-height:1.55}
+.gl b{color:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.stats div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 12px}
+.stats b{display:block;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.04em;color:var(--navy);line-height:1.1}
+.stats span{display:block;font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.35}
+.stats div.hi{background:var(--navy);border-color:var(--navy)}
+.stats div.hi b{color:var(--accent)}
+.stats div.hi span{color:#cdd3e0}
+.pa{font-size:14.5px;color:var(--ink)}
+.pa em{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.06em;background:var(--navy);color:#fff;padding:2px 8px;border-radius:999px;margin-right:6px}
+.pa em.g{background:var(--accent);color:var(--navy)}
+.pa + .pa{margin-top:8px}
+.chart{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:16px}
+.chart h3{font-size:15.5px;margin-bottom:12px}
+.row{display:grid;grid-template-columns:80px 1fr 44px;gap:12px;align-items:center;margin-bottom:9px;font-size:14px}
+.track{background:#eee;border-radius:999px;height:14px;overflow:hidden}
+.fill{height:100%;background:var(--navy);border-radius:999px}
+.fill.hi{background:var(--accent);outline:1px solid var(--navy)}
+.row b{text-align:right}
+.stack{display:flex;height:30px;border-radius:8px;overflow:hidden;border:1px solid var(--navy)}
+.stack div{display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden}
+.s1{background:var(--navy)}.s2{background:#3b5aa0}.s3{background:#8a9bc4}.s4{background:#c9c9c0;color:var(--ink)!important}
+.legend{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:10px;font-size:12.5px;color:var(--sub)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:middle}
+.note{margin-top:12px;font-size:12.5px;color:var(--sub);background:#f1f1ea;border-radius:10px;padding:9px 13px}
+.way{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.way div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;border-top:5px solid var(--navy)}
+.way h3{font-size:16.5px;margin-bottom:8px}
+.way li{font-size:14.5px;padding-left:14px;position:relative;margin-bottom:6px}
+.way li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--accent-dark)}
+footer{background:var(--navy);color:#fff;padding:52px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer h3{font-size:24px;letter-spacing:-.02em}
+footer p{color:#b9c0d0;margin-top:6px}
+footer p a{color:#fff;border-bottom:1px solid var(--accent)}
+@media(max-width:900px){.kpis,.mini,.stats{grid-template-columns:repeat(2,1fr)}.way{grid-template-columns:1fr}}
+@media(max-width:640px){.hero{padding-top:98px}.logo span{display:none}section{padding:48px 0}.case{padding:18px}.row{grid-template-columns:70px 1fr 40px}.tl{padding-left:22px;margin-left:4px}.node::before{left:-33px}.seg small{display:none}.seg b{font-size:11px}.head{padding:14px}}
+@media print{
+@page{size:A4;margin:12mm}
+body{background:#fff;font-size:11.5px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+nav,.cta,.btn,.tools,.ribbon,.ribcap,.plus{display:none!important}
+.hero{padding:0 0 10px;background:#fff}
+section{padding:14px 0}
+.panel{grid-template-rows:1fr!important}
+.card,.case,.kpi,.chart,.q,.way div,.stats div{page-break-inside:avoid;break-inside:avoid;box-shadow:none!important}
+.kpis,.mini,.stats{grid-template-columns:repeat(4,1fr)}
+.way{grid-template-columns:repeat(3,1fr)}
+footer{background:#fff;color:#000;padding:14px 0;border-top:1px solid #ccc}
+footer p{color:#333}
+footer p a{color:#000}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="wrap">
+<a class="logo" href="#summary">허동훈<span>CX</span></a>
+<div class="menu">
+<a href="#summary">Summary</a>
+<a href="#timeline">Timeline</a>
+<a href="#risk">리스크·정책</a>
+<a href="#voc">VOC·실시간</a>
+<a href="#quality">품질·개선</a>
+<a href="#collab">협업·글로벌</a>
+<a href="#way">일하는 방식</a>
+</div>
+</div>
+</nav>
+
+<header class="hero" id="summary">
+<div class="wrap">
+<span class="eyebrow">CX · OPERATION PORTFOLIO · 8년 1개월 · 5개 산업</span>
+<h1>사후 응대를 넘어, <em>데이터와 시스템</em>으로 글로벌 CS 리스크를 선제 제거하는 CX 기획자</h1>
+<p class="lead">허동훈 | 항공, 럭셔리 리테일, 핀테크, 의료 IT, 플랫폼을 거치며 문의를 처리하는 일에서 문제가 반복되지 않는 구조를 만드는 일로 영역을 넓혔습니다. 숫자는 최근 1년 1개월(엔코스테이) 기준입니다.</p>
+<p class="about"><b>엔코스테이(엔코위더스)</b>는 숙소를 내놓는 호스트와 입주하는 세입자를 연결하는 임대 중개 플랫폼입니다. 플랫폼은 통신판매중개업자로서 계약 당사자가 아니기 때문에, 분쟁·미납·결제 리스크를 약관과 운영 기준으로 관리하는 일이 핵심입니다. 저는 이곳에서 <b>CX &amp; Operation 팀장</b>으로 고객 상담, 정책·약관, 리스크 관리를 맡고 있습니다.</p>
+<div class="cta">
+<a class="btn" href="#timeline">8년의 발자취 보기</a>
+</div>
+<div class="kpis">
+<div class="kpi"><b>1,700건+</b><span>Zendesk(문의 관리 시스템) 처리 티켓<br>월 평균 약 130건</span></div>
+<div class="kpi"><b>1.5억 · 90.5%</b><span>월세 미납 추심 회수 (96건 중 86건 완료)</span></div>
+<div class="kpi"><b>방어 약 80%</b><span>카드 결제 분쟁(차지백) 판정·종결 17건, 청구액 기준</span></div>
+<div class="kpi"><b>3회 · 12개 조항</b><span>약관 개정, 신설·변경 조항 수 (v2.1·v2.2)</span></div>
+</div>
+<div class="mini">
+<div><b>2 / 2건 승소</b>공정위·소비자원 대응</div>
+<div><b>365일 자동 감지</b>AI 긴급 CS → Slack → SMS</div>
+<div><b>+40%</b>전화 상담 운영시간 (5h → 7h)</div>
+<div><b>21건 · 20건</b>블랙리스트 관리 · 호스트 리스크 분석</div>
+</div>
+</div>
+</header>
+
+<section id="timeline">
+<div class="wrap">
+<span class="tag">Timeline</span>
+<h2>8년의 발자취: 쌓인 역량이 한곳으로 모이는 과정</h2>
+<p class="desc">막대 길이는 재직 기간 비율입니다. 카드를 누르면 그 자리에서 펼쳐집니다.</p>
+
+<div class="ribbon" id="ribbon">
+<button class="seg" style="flex-grow:15" data-t="n1"><b>대한항공 국제선</b><small>15개월</small></button>
+<button class="seg" style="flex-grow:21" data-t="n2"><b>루이비통코리아</b><small>21개월</small></button>
+<button class="seg" style="flex-grow:39" data-t="n3"><b>토스씨엑스</b><small>3년 3개월</small></button>
+<button class="seg" style="flex-grow:8" data-t="n4"><b>오스템</b><small>8개월</small></button>
+<button class="seg last" style="flex-grow:14" data-t="n5"><b>엔코스테이</b><small>현재</small></button>
+</div>
+<div class="ribcap"><span>2018.05</span><span>2026.12</span></div>
+
+<div class="tools">
+<span class="hint">엔코스테이는 분기별 기록까지 펼쳐집니다.</span>
+<button class="tbtn" id="toggleAll">전체 펼치기</button>
+</div>
+
+<div class="tl">
+
+<div class="node" id="n1"><div class="card">
+<button class="head" aria-expanded="false"><div><div class="per">2018.05 – 2019.07 · 1년 3개월</div><h3>트랜스코스모스코리아 · 대한항공 국제선 상담</h3><span class="num">해외카드 결제 · US DOT 24시간 전액 환불 규정</span></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>해외발행카드 결제 승인(CyberSource), 국가별 규정 기반 <b>환불·변경</b> 처리</li>
+<li>미국행 항공권의 예약 후 24시간 내 전액 환불 규정(US DOT)을 적용한 환불 안내</li>
+<li>재발행·여정 변경 시 수수료와 운임·세금 차액 계산</li>
+</ul></div></div></div></div></div>
+
+<div class="node" id="n2"><div class="card">
+<button class="head" aria-expanded="false"><div><div class="per">2019.08 – 2021.04 · 1년 9개월</div><h3>루이비통코리아 · 클라이언트서비스 어드바이저</h3><span class="num">Wardrobing 프로모션 팀 내 1위 · 프랑스 본사 UAT</span></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>제품 수선(A/S) 접수와 <b>결함제품 전수조사·리콜(Phoenix) 해피콜</b> 수행</li>
+<li>프랑스 본사와 영어 컨퍼런스 콜로 신규 시스템 사용자 인수 테스트(UAT)에 참여한 뒤 직원 전파</li>
+<li>영어 콜·이메일 전담, VIP 고객 관리</li>
+</ul></div></div></div></div></div>
+
+<div class="node" id="n3"><div class="card">
+<button class="head" aria-expanded="false"><div><div class="per">2021.06 – 2024.08 · 3년 3개월</div><h3>토스씨엑스 · 고객상담 Customer Hero</h3><span class="num">전사 VoC 개선안 발표 · 태블로 자동화 협업</span></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>고객의 소리(VoC)를 모니터링한 뒤 팀별 <b>개선 요청 자료</b>를 작성하고 개선 미팅 진행</li>
+<li>주간 성과 리포트 제작, 팀원 성과 정량화</li>
+<li>앱 장애 시 사내 전파·TTS 대응, 금융감독원 민원 대응안 논의</li>
+</ul></div></div></div></div></div>
+
+<div class="node" id="n4"><div class="card">
+<button class="head" aria-expanded="false"><div><div class="per">2024.12 – 2025.07 · 8개월</div><h3>오스템임플란트 · 원격 IT기술전문 상담 대리</h3><span class="num">OS · SQL · 네트워크 3계층 원인 분리</span></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>치과용 소프트웨어·구강 촬영 프로그램 오류를 <b>원격 조치</b>, 해결 불가 건은 유관부서에 개선 요청</li>
+<li>상담 매뉴얼 작성과 교육</li>
+</ul></div></div></div></div></div>
+
+<div class="node main" id="n5"><div class="card open">
+<button class="head" aria-expanded="true"><div><div class="per">2025.11 – 현재 · 1년 1개월</div><h3>엔코스테이(엔코위더스) · CX &amp; Operation 팀장</h3><span class="num">약관 3회 · 추심 1.5억 · 차지백 방어 약 80% · 공정위 2/2 승소</span></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body">
+<ul class="b">
+<li>업무 관리 툴(Asana)로 정책·약관, 개인정보, 연체·추심, 호스트 유치, 마케팅 협업 업무 <b>40건+</b> 완료, 헬프센터 아티클 <b>10건+</b>, 분쟁 에스컬레이션 <b>12건</b></li>
+<li>블랙리스트 호스트 <b>21건</b> 관리, 추천불가 호스트 <b>20건</b> 리스크 분석</li>
+</ul>
+<div class="subhead">분기별 기록</div>
+
+<div class="q"><button class="head" aria-expanded="false"><div><div class="per">2025 Q4</div><h3>온보딩 · 운영 체계 수립</h3></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>입사 즉시 실무 투입, 온보딩 <b>3개월 PLAN</b> 수립</li>
+<li>Risk-management 시트 구축 착수, VOC 대시보드 구조 설계</li>
+<li>운영팀 2026 목표·Core Values·자체 회고 주기 설계</li>
+</ul></div></div></div></div>
+
+<div class="q"><button class="head" aria-expanded="false"><div><div class="per">2026 Q1</div><h3>약관 v2.1 · 정책 고도화</h3></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>거절 과다 호스트 제재 근거 등 약관 공백을 메우는 v2.1을 단독 개정, <b>5개 조항</b> 신설·변경 (3/16 시행)</li>
+<li>이상거래 탐지(FDS) 후속조치 프로세스 정비, VOC 대시보드 1차 초안, 운영팀 KPI 차트 구축</li>
+</ul></div></div></div></div>
+
+<div class="q"><button class="head" aria-expanded="false"><div><div class="per">2026 Q2</div><h3>불가항력 정책 · 수수료 도입 · 약관 v2.2</h3></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>불가항력 정책을 <b>하루(4/1)</b> 만에 약관 반영·공지·커뮤니케이션까지 완료</li>
+<li>호스트 수수료 도입에 맞춰 약관 v2.2 개정, <b>7개 조항</b> 신설·변경 (6/15 시행)</li>
+<li>미납 <b>1~7일차</b> 단계별 대응 체계, 호스트 수수료 정책 작성 후 경영진 검토</li>
+</ul></div></div></div></div>
+
+<div class="q"><button class="head" aria-expanded="false"><div><div class="per">2026 Q3</div><h3>추심 체계 · 전화 상담 · 매물 검수</h3></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>전화·문자 통합 상담 도입, 운영시간 <b>+40%</b> (평일 10~15시 → 10~17시)</li>
+<li>매물 검수 체크리스트 + 보완 메일 자동 발송, 위로금 승인 플로우 설계</li>
+<li>월세 미납 추심 <b>96건</b> 착수 (9/14~)</li>
+</ul></div></div></div></div>
+
+<div class="q"><button class="head" aria-expanded="false"><div><div class="per">2026 Q4 (12/13 기준)</div><h3>추심 성과 · AI 긴급 감지 · 약관 v3.0</h3></div><span class="plus">+</span></button>
+<div class="panel"><div class="in"><div class="body"><ul class="b">
+<li>추심 <b>86 / 96건</b> 완료, 약 <b>1.5억 원</b> 회수·정리 (총 1.66억 원 중)</li>
+<li>AI 긴급 감지 <b>365일</b> 개발 완료 보고 (12/9), Zendesk 챗봇 테스트 질문 <b>38개</b>·상담사 이관 대화 <b>95건</b> 분류</li>
+<li>약관 v3.0 개정 진행, <b>8개 문서</b> 연쇄 수정</li>
+</ul></div></div></div></div>
+
+</div></div></div></div></div>
+
+</div>
+</div>
+</section>
+
+<section id="risk">
+<div class="wrap">
+<span class="tag">Deep Dive 1</span>
+<h2>문제가 생기기 전에 걸러내는 구조</h2>
+<p class="desc">등록, 계약, 정책 단계에서 리스크를 걸러내고 기준을 문서와 시스템으로 남겼습니다.</p>
+
+<div class="case">
+<h3>① 약관·정책 3회 개정</h3>
+<div class="src">v2.1(3/16) → v2.2(6/15) → v3.0(진행 중)</div>
+<div class="stats">
+<div class="hi"><b>3회</b><span>약관 단독 개정</span></div>
+<div><b>12개</b><span>신설·변경 조항 (v2.1 5 + v2.2 7)</span></div>
+<div><b>8개</b><span>v3.0 연쇄 수정 문서</span></div>
+<div><b>3/10 → 3/16</b><span>v2.1 개정 공지 → 시행</span></div>
+</div>
+<p class="pa"><em>문제</em>거절을 과도하게 하는 호스트를 제재할 근거가 없었고, 계약 불이행·직거래 같은 현장 이슈마다 약관 공백이 반복됨</p>
+<p class="pa"><em class="g">v2.1</em>호스트 의무 보강(제7조), 금지 행위 추가(제8조), 거절 과다 호스트 제재 근거(제17조), 계약 불이행 대응 기준 강화(제24조), 조기퇴거 시 협의 의무(제31조) 신설·변경</p>
+<p class="pa"><em class="g">v2.2 · v3.0</em>v2.2는 호스트 수수료 도입에 맞춘 조항 신설·강화, v3.0은 호스트·세입자 한글/영문 약관과 개인정보처리방침, 공지까지 8개 문서를 함께 정비하며 조기퇴거 규정을 반영</p>
+<p class="pa"><em class="g">결과</em>시행 이후 조기퇴거 분쟁에서 약관 조항(합리적 협의 의무, 위약금 상한)을 근거로 호스트를 설득하는 데 활용 (9월)</p>
+</div>
+
+<div class="case">
+<h3>② 불가항력 정책, 하루 만에 일괄 반영</h3>
+<div class="src">2026.03 미팅 → 3/27 개선안 공유 → 4/1 완료</div>
+<div class="gl"><b>불가항력</b> 천재지변처럼 당사자가 통제할 수 없는 사유로 계약 이행이 어려운 상황</div>
+<div class="stats">
+<div class="hi"><b>1일</b><span>검토 → 약관 → 공지 → 커뮤니케이션 (4/1)</span></div>
+<div><b>1개 원칙</b><span>사태 발생 이후 체결된 예약은 면제 제외</span></div>
+<div><b>벤치마크</b><span>에어비앤비 정책 비교</span></div>
+<div><b>제29조의2</b><span>v2.2·v3.0에도 계승</span></div>
+</div>
+<p class="pa"><em>문제</em>기존 약관에는 "통제 불가능한" 수준의 모호한 규정만 있어, 실제 사유가 생겼을 때 적용 기준과 증빙 서류 기준이 없었음</p>
+<p class="pa"><em class="g">해결</em>적용 기준, 증빙 서류 기준, 면제 범위를 새로 정리해 약관 개정과 호스트·게스트 공지까지 한 번에 마무리</p>
+</div>
+
+<div class="case">
+<h3>③ 공정위·소비자원 대응 2건</h3>
+<div class="src">2026.08 – 2026.09</div>
+<div class="stats">
+<div class="hi"><b>2 / 2건</b><span>종결·승소</span></div>
+<div><b>소비자원</b><span>호스트 민원 → 각하 종결</span></div>
+<div><b>공정위</b><span>호스트 약관 불공정 약관 심사 청구 (8/25 접수)</span></div>
+<div><b>1건</b><span>소명 자료 패키지 제출, 경영진 보고 (9/18)</span></div>
+</div>
+<p class="pa"><em>소비자원 건</em>호스트가 "세입자의 초과 관리비 회수 책임을 플랫폼이 져야 한다"며 민원을 제기. 플랫폼은 통신판매중개업자로서 계약 당사자가 아니며 관리비 정산은 당사자 간 협의 사항이라고 소명해 각하 종결</p>
+<p class="pa"><em>공정위 건</em>호스트 이용약관에 대한 불공정 약관 심사 청구가 접수되어 소명 자료를 직접 정리·제출했고, 승소로 마무리</p>
+</div>
+
+<div class="case">
+<h3>④ 매물 검수 · 호스트 리스크 관리</h3>
+<div class="src">2026.04 검수 시트 생성 → 2026.07 검수 시스템 구축 → 2026.08 AI 검수 가동</div>
+<div class="gl"><b>블랙리스트</b> 위약금 미납, 직거래 유도, 이중 부킹, 세입자 기만 등으로 등록·관리하는 호스트 &nbsp;|&nbsp; <b>추천불가 호스트</b> 분쟁 이력과 운영 지표(계약률, 거절률 등)를 종합 점수로 분석해 노출을 제한할 호스트</div>
+<div class="stats">
+<div class="hi"><b>21건</b><span>블랙리스트 등록·관리</span></div>
+<div><b>20건</b><span>추천불가 호스트 리스크 분석</span></div>
+<div><b>10점 만점</b><span>위험도 점수 기반 AI 매물 검수 (7점 이상 자동조치 후보)</span></div>
+<div><b>자동 발송</b><span>보완 요청 메일</span></div>
+</div>
+<p class="pa"><em>문제</em>사진·설명·옵션·운영정책 위반 여부를 사람이 개별 확인</p>
+<p class="pa"><em class="g">해결</em>검수 항목을 체크리스트로 표준화하고 보완 요청을 자동화. 이후 설명 길이, 캡처·AI 이미지, 직거래 유도, 외부 메신저 노출, 민감정보를 위험도 점수로 걸러내는 AI 검수까지 확장</p>
+</div>
+
+<div class="case">
+<h3>⑤ 추심 · 차지백 대응</h3>
+<div class="src">2025.11 – 2026.12 · 추심 9/14~10/28 기간 성과</div>
+<div class="gl"><b>추심</b> 월세 회차별 결제가 미납된 건을 회수하는 업무 &nbsp;|&nbsp; <b>차지백</b> 카드 결제 후 카드 소지자가 카드사에 이의를 제기해 결제가 취소될 수 있는 분쟁. 카드사에 증빙을 소명해 결제를 지키는 것을 "방어"라고 부름</div>
+<div class="stats">
+<div class="hi"><b>86 / 96건</b><span>추심 완료 (89.6%)</span></div>
+<div class="hi"><b>1.5억 원</b><span>회수·정리, 금액 기준 90.5%</span></div>
+<div><b>22건</b><span>차지백 대응, 총 청구액 약 3,548만 원</span></div>
+<div><b>방어 약 80%</b><span>판정·종결 17건 중 승소·금액 보전·자체 종결 합계, 청구액 기준</span></div>
+</div>
+<div class="chart" style="margin-bottom:12px">
+<h3>차지백 판정·종결 17건 결과 (청구액 약 2,113만 원)</h3>
+<div class="stack">
+<div class="s1" style="width:53.4%">승소 8건 53%</div>
+<div class="s2" style="width:16.2%">보전 2건 16%</div>
+<div class="s3" style="width:10.6%">종결 2건</div>
+<div class="s4" style="width:19.9%">패소 5건 20%</div>
+</div>
+<div class="legend"><span><i class="s1"></i>승소 1,127만 원</span><span><i class="s2"></i>원결제 환불 후 재결제 342만 원</span><span><i class="s3"></i>자체 종결(손실 없음) 223만 원</span><span><i class="s4"></i>패소 420만 원</span></div>
+<p class="note">접수 사유는 "본인 미사용 주장"이 22건 중 11건으로 가장 많았습니다. 진행 중 4건(861만 원)과 계좌이체로 선확보한 1건(574만 원)은 제외한 수치이며, 패소 1건은 이후 70% 보전 결제를 받았습니다.</p>
+</div>
+<p class="pa"><em>문제</em>미납과 결제 분쟁이 매출과 신뢰를 동시에 훼손</p>
+<p class="pa"><em class="g">해결</em>미납 1일차 세입자 안내 → 3일차 호스트 연체 알림 → 7일차 이후 추심 착수의 단계별 절차서를 만들고, 차지백 소명용 증거물 프레임워크를 정립. 추심 실무는 팀원과 분담하고 프로세스 설계·코칭·성과 관리를 직접 수행</p>
+</div>
+</div>
+</section>
+
+<section id="voc">
+<div class="wrap">
+<span class="tag">Deep Dive 2</span>
+<h2>데이터로 읽고, 이상 신호를 먼저 잡는 체계</h2>
+<p class="desc">VOC를 처리 건수가 아니라 원인과 개선 주체로 구조화하고, 이상 징후는 자동으로 전달되게 만들었습니다.</p>
+
+<div class="chart">
+<h3>분기별 Zendesk 처리 티켓 (엔코스테이)</h3>
+<div class="row"><span>2025 Q4</span><div class="track"><div class="fill" style="width:81%"></div></div><b>425</b></div>
+<div class="row"><span>2026 Q1</span><div class="track"><div class="fill hi" style="width:100%"></div></div><b>522</b></div>
+<div class="row"><span>2026 Q2</span><div class="track"><div class="fill" style="width:47%"></div></div><b>248</b></div>
+<div class="row"><span>2026 Q3</span><div class="track"><div class="fill" style="width:60%"></div></div><b>312</b></div>
+<div class="row"><span>2026 Q4</span><div class="track"><div class="fill" style="width:41%"></div></div><b>216</b></div>
+<p class="note">Q1 최고 볼륨 이후 정책 정비, 자동화, 전화 채널 도입이 이어졌습니다. 2026 Q4는 12월 13일 기준입니다.</p>
+</div>
+
+<div class="case">
+<h3>① VOC 대시보드 · 태그 체계</h3>
+<div class="src">2025.12 설계 → 2026.01 1차 초안</div>
+<div class="gl"><b>VOC</b> Voice of Customer, 고객 문의·불만 데이터 &nbsp;|&nbsp; <b>태그</b> Zendesk 티켓에 붙여 문의를 분류하는 꼬리표</div>
+<div class="stats">
+<div class="hi"><b>4축</b><span>유형 · 원인 · 심각도 · 개선 주체</span></div>
+<div><b>3지표</b><span>유형 · 빈도 · 리드타임</span></div>
+<div><b>분기 KPI</b><span>Q2 KPI 4/16 확정</span></div>
+<div><b>주 1회</b><span>우선순위 공유 체계</span></div>
+</div>
+<p class="pa"><em>문제</em>문의가 유형별로 흩어져 반복 원인과 우선순위를 알기 어려움</p>
+<p class="pa"><em class="g">해결</em>태그를 4축으로 재설계하고 대시보드·KPI 차트로 시각화</p>
+</div>
+
+<div class="case">
+<h3>② AI 긴급 감지 · 봇 자가개선</h3>
+<div class="src">2026.11 설계 착수 → 2026.12 개발 완료 보고 · 개발자 협업 · 12월 말 SMS 자동 발송까지 완성 예정</div>
+<div class="stats">
+<div class="hi"><b>365일</b><span>연중무휴 자동 탐지</span></div>
+<div><b>2종 판정</b><span>자동 긴급 · 수동 검토 긴급</span></div>
+<div><b>3단계</b><span>감지 → Slack → 호스트 SMS</span></div>
+<div><b>LLM 판정</b><span>키워드 일치가 아닌 맥락 기반</span></div>
+</div>
+<p class="pa"><em>문제</em>3인 체제 전환 후 주말·공휴일 긴급 티켓 대응 공백</p>
+<p class="pa"><em class="g">해결</em>AI가 맥락으로 긴급성을 판정해 명확한 건은 자동 처리, 안전·분쟁 위험이나 판단이 불확실한 건은 운영팀 검토로 분기. 긴급 판단 기준과 유형별 조건 명세를 팀원과 함께 작성하고, 감지부터 호스트 SMS 발송까지의 흐름을 개발자와 설계</p>
+</div>
+
+<div class="case">
+<h3>③ 전화·문자 통합 상담 채널</h3>
+<div class="src">2026.09 프로젝트 주도</div>
+<div class="gl"><b>IVR</b> 전화 자동응답 안내 &nbsp;|&nbsp; <b>TTS</b> 문자를 음성으로 읽어 주는 안내 멘트 &nbsp;|&nbsp; <b>Matrix Talk</b> Zendesk 화면 안에서 전화·문자를 함께 처리하는 통합 툴</div>
+<div class="stats">
+<div class="hi"><b>+40%</b><span>운영시간 5h → 7h</span></div>
+<div><b>1개</b><span>전화·문자 통합 툴</span></div>
+<div><b>IVR</b><span>시나리오·TTS 멘트 설계</span></div>
+<div><b>10월</b><span>운영시간 확대 시작</span></div>
+</div>
+<p class="pa"><em>문제</em>채팅·이메일만으로는 급한 계약·정산 문의를 받기 어려움</p>
+<p class="pa"><em class="g">해결</em>채널을 통합하고 문의 유형별 분기와 안내 멘트를 설계, 헬프센터 연락처 안내까지 함께 개정</p>
+</div>
+</div>
+</section>
+
+<section id="quality">
+<div class="wrap">
+<span class="tag">Deep Dive 3</span>
+<h2>접수에서 끝내지 않고 개선으로 이어 가는 루프</h2>
+<p class="desc">보상 기준, 헬프센터, 기능 개선 요구사항으로 불편이 반복되지 않게 만들었습니다.</p>
+
+<div class="case">
+<h3>① 위로금 · 보상 기준</h3>
+<div class="src">2026.07</div>
+<div class="gl"><b>위로금</b> 서비스 문제로 불편을 겪은 이용자에게 지급하는 보상</div>
+<div class="stats">
+<div class="hi"><b>10만 원</b><span>적용 한도 기준 정립</span></div>
+<div><b>2단계</b><span>운영팀 → 재무팀 승인</span></div>
+<div><b>1개</b><span>지급요청서 시트 연동</span></div>
+<div><b>표준화</b><span>케이스별 편차 제거</span></div>
+</div>
+<p class="pa"><em>문제</em>보상이 케이스마다 달라 기준과 승인 경로가 불명확</p>
+<p class="pa"><em class="g">해결</em>기준과 승인 플로우를 한 흐름으로 설계</p>
+</div>
+
+<div class="case">
+<h3>② 운영 관점의 기능 개선 요구</h3>
+<div class="src">2026.03 – 2026.12</div>
+<div class="gl"><b>직거래</b> 플랫폼 밖에서 호스트와 세입자가 직접 거래해 수수료와 보호 장치를 우회하는 행위 &nbsp;|&nbsp; <b>조기퇴거</b> 계약 기간 만료 전 퇴실</div>
+<div class="stats">
+<div class="hi"><b>3건</b><span>기능 개선 제안·기획 (채팅 고도화, 조기퇴거, 긴급 감지)</span></div>
+<div><b>1회</b><span>호스트 정기 간담회 기획</span></div>
+<div><b>3개</b><span>직거래 탐지 마스킹 · 긴급 티켓 자동 생성 · 약관 버전 자동 분기</span></div>
+<div><b>v2.2 / v3.0</b><span>조기퇴거 기준 자동 분기·감경 기능 제안</span></div>
+</div>
+<p class="pa"><em>문제</em>운영 중 발견되는 오류와 우회 행위가 기능 개선으로 이어지지 않으면 반복됨</p>
+<p class="pa"><em class="g">해결</em>직거래 의심 정보 마스킹, 긴급 티켓 자동 생성, 약관 버전별 자동 분기를 요구사항으로 문서화</p>
+</div>
+
+<div class="case">
+<h3>③ 헬프센터 · 셀프서브</h3>
+<div class="src">2026.03 – 2026.07</div>
+<div class="stats">
+<div class="hi"><b>10건+</b><span>아티클 작성·수정</span></div>
+<div><b>2종</b><span>호스트·게스트 헬프센터 개편</span></div>
+<div><b>3주제</b><span>결제 입증, 직거래 방지, 가격 조정</span></div>
+<div><b>상담 전</b><span>자가 해결 경로 확보</span></div>
+</div>
+<p class="pa"><em>문제</em>반복 문의가 상담으로 계속 유입되고 리스크 안내가 부족</p>
+<p class="pa"><em class="g">해결</em>핵심 리스크 주제를 아티클로 먼저 안내하고 데이터 노출 위험까지 검토</p>
+</div>
+</div>
+</section>
+
+<section id="collab">
+<div class="wrap">
+<span class="tag">Deep Dive 4</span>
+<h2>여러 팀과 합의하고, 합의를 정책으로 남기는 일</h2>
+<p class="desc">개발, 재무, 결제사, 경영진과 우선순위를 맞추고, 외국인 고객을 위한 다국어 운영도 함께 관리했습니다.</p>
+
+<div class="case">
+<h3>① 이해관계자 협업</h3>
+<div class="src">2025.11 – 2026.12</div>
+<div class="gl"><b>FDS</b> 이상거래 탐지 시스템. 의심 결제를 보류·정산 지연 처리한 뒤 후속조치를 하는 흐름을 결제사와 정비</div>
+<div class="stats">
+<div class="hi"><b>5개 조직</b><span>결제사 · 개발 · 재무 · 경영진 · 마케팅</span></div>
+<div><b>40건+</b><span>업무 관리 툴(Asana) 완료 업무</span></div>
+<div><b>4개</b><span>2027 운영팀 전략 키워드</span></div>
+<div><b>2회</b><span>2027 전략 공유 미팅 참석</span></div>
+</div>
+<p class="pa"><em>문제</em>운영 이슈가 결제·재무·개발·경영 판단에 걸쳐 부서별로 흩어짐</p>
+<p class="pa"><em class="g">해결</em>정산·FDS 후속조치, 승인 플로우, 긴급 감지 명세를 부서별로 합의해 문서화</p>
+</div>
+
+<div class="case">
+<h3>② 다국어 운영 · 해외 결제</h3>
+<div class="src">2025.11 – 2026.12</div>
+<div class="gl"><b>3DS</b> 카드 결제 시 본인 인증 단계 &nbsp;|&nbsp; <b>MID 라우팅</b> 결제 건을 어느 가맹점 계정으로 처리할지 정하는 설정</div>
+<div class="stats">
+<div class="hi"><b>2개 언어</b><span>한글·영문 약관과 개인정보처리방침</span></div>
+<div><b>3대 항목</b><span>3DS · MID 라우팅 · 차지백 책임 구조 검토</span></div>
+<div><b>1건</b><span>3DS 적용 차지백 승소 (₩1,595,760)</span></div>
+<div><b>다국어</b><span>푸터 정책 링크 적용</span></div>
+</div>
+<p class="pa"><em>문제</em>외국인 고객이 계약·결제 정보를 오해하고 해외 카드 결제에서 실패·분쟁 발생</p>
+<p class="pa"><em class="g">해결</em>다국어 문서의 정합성을 관리하고 결제 구조를 제품·결제팀, PG사와 검토</p>
+</div>
+
+<div class="case">
+<h3>③ 팀 운영 · 외주 전략</h3>
+<div class="src">2025.11 – 2026.12</div>
+<div class="gl"><b>BPO</b> 상담 업무를 외부 전문 업체에 맡기는 CS 외주화</div>
+<div class="stats">
+<div class="hi"><b>3인 체제</b><span>11/16 전환 후에도 운영 유지</span></div>
+<div><b>1건</b><span>BPO(CS 외주화) 전략 문서</span></div>
+<div><b>1건</b><span>3인 체제 지속 가능성 보고서</span></div>
+<div><b>권한 위임</b><span>데이터 변경 처리 (12/9)</span></div>
+</div>
+<p class="pa"><em>문제</em>B2B 전담, 타 팀 이동으로 인원이 줄어든 상태에서 성수기 대응 여력이 부족</p>
+<p class="pa"><em class="g">해결</em>2027년 일요일 근무 폐지·성수기 한정 외주 인력 활용을 제안하고, CS 외주화 이후 호스트·매물 담당과 게스트 여정·결제 담당으로 역할을 재정의</p>
+</div>
+</div>
+</section>
+
+<section id="way">
+<div class="wrap">
+<span class="tag">How I Work</span>
+<h2>일하는 방식</h2>
+<div class="way">
+<div><h3>근거로 말한다</h3><ul><li>차지백 소명은 결제자 본인 취소 로그와 약관으로</li><li>성과는 수치로 기록하고 분기마다 비교</li></ul></div>
+<div><h3>먼저 구조를 만든다</h3><ul><li>기준이 없으면 체크리스트와 절차서부터</li><li>1차 기준을 빠르게 배포하고 v2, v3로 고도화</li></ul></div>
+<div><h3>끝까지 정리한다</h3><ul><li>정책, 약관, 공지, 상담 가이드를 한 흐름으로 마무리</li><li>인수인계와 권한 위임으로 팀이 돌아가게 남김</li></ul></div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div>
+<h3>허동훈</h3>
+<p><a href="mailto:rudwk4455@naver.com">rudwk4455@naver.com</a></p>
+</div>
+</div>
+</footer>
+
+<script>
+(function(){
+function setOpen(card,open){
+card.classList.toggle('open',open);
+var h=card.querySelector(':scope > .head');
+if(h)h.setAttribute('aria-expanded',open?'true':'false');
+}
+document.querySelectorAll('.card > .head, .q > .head').forEach(function(h){
+h.addEventListener('click',function(){
+var c=h.parentElement;
+setOpen(c,!c.classList.contains('open'));
+});
+});
+var allBtn=document.getElementById('toggleAll');
+var allOpen=false;
+allBtn.addEventListener('click',function(){
+allOpen=!allOpen;
+document.querySelectorAll('.card, .q').forEach(function(c){setOpen(c,allOpen)});
+allBtn.textContent=allOpen?'전체 접기':'전체 펼치기';
+});
+var segs=document.querySelectorAll('.seg');
+segs.forEach(function(s){
+s.addEventListener('click',function(){
+var n=document.getElementById(s.dataset.t);
+setOpen(n.querySelector('.card'),true);
+n.scrollIntoView({behavior:'smooth',block:'start'});
+segs.forEach(function(x){x.classList.remove('on')});
+s.classList.add('on');
+});
+});
+var links=document.querySelectorAll('.menu a');
+var secs=[].map.call(links,function(a){return document.querySelector(a.getAttribute('href'))});
+function onScroll(){
+var y=window.scrollY+120,cur=0;
+secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});
+links.forEach(function(a,i){a.classList.toggle('active',i===cur)});
+}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
